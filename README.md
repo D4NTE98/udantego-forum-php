@@ -318,9 +318,3 @@ Dla chętnych możliwe kierunki dalszej rozbudowy obejmują:
 Projekt rozwijany był dla platformy **uDantego.pl**.
 
 Zezwalamy na korzystanie z kodu silnika w pełni ;)
-
-> Nie zezwalam na kopiowanie, rozpowszechnianie ani wykorzystywanie mojego kodu bez wcześniejszej zgody autora.
-
----
-
-*© uDantego.pl – uDantego Forum Engine. All rights reserved.*

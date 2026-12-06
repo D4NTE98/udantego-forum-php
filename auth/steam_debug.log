@@ -1,0 +1,190 @@
+
+Array
+(
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-09-27T15:31:12ZJUS+JJQbZfLlNbGllgnM8qvXFGY=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => QmifjzRkr+11oclGpd9kQi3uPz4=
+)
+Array
+(
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-09-27T15:32:36ZvdbKoSpHq3h9FEldHxTxQIcc9Ks=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => oj4JYNZr6/7mNhvUjRROBPia5GU=
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-09-27T15:32:36ZvdbKoSpHq3h9FEldHxTxQIcc9Ks=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => oj4JYNZr6/7mNhvUjRROBPia5GU=
+)
+Array
+(
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-09-27T15:34:27ZYOXyfCBFkKEZhA2JNHoz1qY6tUM=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => j95KG6yAxC7UZBO9GGFC7JuyCJM=
+)
+Array
+(
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-09-27T15:35:51ZYoyW/feBA/wvFPtqCNHBl9agNPw=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => 9jDU0JQGjShHEgn+ZH63sYfDgzM=
+)
+Array
+(
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-09-27T15:36:32ZyJT6TUfdBg+qy4KSu+g6P2apETY=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => 5c/mwG2xCX2zvtbh6vL+dkii7PY=
+)
+Array
+(
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-09-27T15:38:44Z+8+WpkYpGj8AmGMU/X6qTxGQmfs=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => CMjwZaJzBTYTLkj4cfMMgclobwM=
+)
+Array
+(
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-09-27T15:41:56ZJomN/Ucvh1HxMd7DTgDIBEGLN5A=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => Qa/erPD62r6GpeJJ9+qrQPXFUo8=
+)
+Array
+(
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-09-27T18:58:06Zh95iJMz0RN7nYjWiQOgPgSAFu9Y=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => zE9pvguouUXIJQvIn8WKUm7CkpY=
+)
+Array
+(
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-09-27T18:58:16Z2X2XlGPwZm992R8jMKMwwxpHLAA=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => 1h+lpdIrlUV9AFOxnGVqkIE1iF4=
+)
+Array
+(
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-10-02T15:38:47Z0dYY9QhFv+ew0es1G2XXu50Zqkk=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => O8iTtPc6bvF2OARPTS6XMagQ9OY=
+)
+Array
+(
+)
+Array
+(
+    [openid_ns] => http://specs.openid.net/auth/2.0
+    [openid_mode] => id_res
+    [openid_op_endpoint] => https://steamcommunity.com/openid/login
+    [openid_claimed_id] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_identity] => https://steamcommunity.com/openid/id/76561199803033455
+    [openid_return_to] => https://udantego.pl/auth/steam.php
+    [openid_response_nonce] => 2025-11-16T11:31:52Zz2CzsGf2zfTpnT1+6RCkwMxn+5o=
+    [openid_assoc_handle] => 1234567890
+    [openid_signed] => signed,op_endpoint,claimed_id,identity,return_to,response_nonce,assoc_handle
+    [openid_sig] => p6EuJD8qHbG4HB68cmS6NPGboD8=
+)

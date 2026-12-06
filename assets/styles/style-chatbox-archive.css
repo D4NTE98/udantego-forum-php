@@ -1,0 +1,75 @@
+.archive-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 10px;
+    color: #e0e0e0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.archive-container h2 {
+    margin-bottom: 20px;
+    color: #ff4c4c;
+}
+
+.archive-search {
+    display: flex;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+.archive-search input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background: #2a2a2a;
+    color: #fff;
+}
+
+.archive-search button {
+    padding: 10px 18px;
+    background-color: #ff4c4c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.archive-messages {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.message-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background-color: #222;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.message-item .avatar {
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+}
+
+.message-content {
+    flex: 1;
+}
+
+.message-content .date {
+    font-size: 12px;
+    color: #aaa;
+    margin-left: 6px;
+}
+
+.message-content .text {
+    margin-top: 6px;
+    font-size: 15px;
+    line-height: 1.5;
+}

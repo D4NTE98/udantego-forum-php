@@ -1,0 +1,145 @@
+/* ======== GLOBAL STYLE ======== */
+body {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+  font-family: "Inter", "Segoe UI", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 1.6;
+  padding: 10px 15px;
+}
+
+/* Links */
+a {
+  color: #e74c3c;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #b83b2d;
+}
+
+/* Paragraphs */
+p {
+  margin: 0 0 10px;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff;
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+}
+
+h1 { font-size: 22px; border-bottom: 1px solid #333; }
+h2 { font-size: 20px; border-bottom: 1px solid #333; }
+h3 { font-size: 18px; }
+
+/* Lists */
+ul, ol {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+/* Blockquote */
+blockquote {
+  background-color: #2b2b2b;
+  border-left: 4px solid #e74c3c;
+  padding: 10px 15px;
+  margin: 10px 0;
+  color: #c0c0c0;
+}
+
+/* Code blocks */
+pre, code {
+  background-color: #2d2d2d;
+  color: #e6e6e6;
+  font-family: "Fira Code", monospace;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+pre {
+  display: block;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0;
+}
+
+table, th, td {
+  border: 1px solid #444;
+}
+
+th {
+  background-color: #333;
+  color: #fff;
+}
+
+td {
+  padding: 6px 10px;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  border: 1px solid #444;
+  border-radius: 4px;
+}
+
+/* Horizontal rule */
+hr {
+  border: none;
+  border-top: 1px solid #444;
+  margin: 15px 0;
+}
+
+/* Główna ramka edytora */
+.tox {
+  background-color: #2a2a2a !important;
+  border: 1px solid #444 !important;
+  border-radius: 6px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.4);
+}
+
+/* Pasek narzędzi */
+.tox-toolbar, .tox-toolbar__overflow, .tox-toolbar__primary {
+  background-color: #2a2a2a !important;
+  border-bottom: 1px solid #444 !important;
+}
+
+/* Przyciski */
+.tox .tox-tbtn {
+  color: #ccc !important;
+}
+
+.tox .tox-tbtn:hover {
+  background-color: #3a3a3a !important;
+}
+
+.tox .tox-tbtn--enabled,
+.tox .tox-tbtn--active {
+  background-color: #e74c3c !important;
+  color: #fff !important;
+}
+
+/* Menu rozwijane */
+.tox-menu {
+  background-color: #2a2a2a !important;
+  border: 1px solid #444 !important;
+}
+
+.tox-menu .tox-collection__item {
+  color: #ccc !important;
+}
+
+.tox-menu .tox-collection__item:hover {
+  background-color: #3a3a3a !important;
+}

@@ -1,0 +1,454 @@
+/* OgÃ³lne */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Kontener gÅ‚Ã³wny */
+.conversations-container {
+    display: flex;
+    height: 80vh;
+    max-width: 1400px;
+    margin: 20px auto;
+    background: #1e1e1e;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Lista konwersacji */
+.conversations-sidebar {
+    width: 30%;
+    background: #252525;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.conversations-sidebar h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    text-align: center;
+    color: #e74c3c;
+}
+
+.conversations-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.conversations-sidebar li {
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    transition: background 0.3s;
+}
+
+.conversations-sidebar li.active,
+.conversations-sidebar li:hover {
+    background: #333;
+}
+
+.conversations-sidebar a {
+    text-decoration: none;
+    color: #fff;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
+}
+
+.conversations-sidebar .avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid #e74c3c;
+}
+
+#start-conversation {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #e74c3c;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+#start-conversation:hover {
+    background: #c0392b;
+}
+
+/* Okno rozmowy */
+.chat-window {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: #181818;
+    padding: 20px;
+    overflow: hidden;
+}
+
+
+.username {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+    color: #adadad;
+}
+
+.message me {
+    color: #fff;
+    text-align: right;
+}
+
+/* Formularz wysyÅ‚ania wiadomoÅ›ci */
+#message-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#message-form input {
+    flex-grow: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background: #252525;
+    color: #fff;
+}
+
+#message-form button {
+    background: #e74c3c;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+#message-form button:hover {
+    background: #c0392b;
+}
+
+/* WskaÅºnik "uÅ¼ytkownik pisze..." */
+#typing-indicator {
+    font-size: 12px;
+    color: #aaa;
+    padding: 5px;
+    display: none;
+}
+
+/* ResponsywnoÅ›Ä‡ */
+@media (max-width: 768px) {
+    .conversations-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .conversations-sidebar {
+        width: 100%;
+        height: 200px;
+        overflow-x: auto;
+        display: flex;
+        flex-direction: row;
+        white-space: nowrap;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .conversations-sidebar ul {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .conversations-sidebar li {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+        min-width: 100px;
+        text-align: center;
+    }
+
+    .chat-window {
+        padding: 10px;
+    }
+
+    .message {
+        max-width: 80%;
+    }
+
+    #message-form input {
+        font-size: 14px;
+    }
+
+    #message-form button {
+        font-size: 14px;
+    }
+}
+
+/* Styl dla modala */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 500px;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(255, 0, 0, 0.5);
+}
+
+/* Overlay dla modala */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 999;
+}
+
+/* NagÅ‚Ã³wek modala */
+.modal h2 {
+    margin-bottom: 15px;
+    color: #ff4444;
+    text-align: center;
+}
+
+/* Kontener dla pÃ³l formularza - wyrÃ³wnanie */
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* RÃ³wne odstÄ™py miÄ™dzy polami */
+}
+
+/* Stylizacja pÃ³l formularza */
+.modal input[type="text"],
+.modal textarea {
+    width: calc(100% - 20px); /* Odejmuje padding modala dla rÃ³wnego odstÄ™pu */
+    padding: 10px;
+    margin: 0 auto; /* Centrowanie */
+    border: 1px solid #444;
+    background: #222;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+    display: block;
+}
+
+/* Przyciski */
+.modal-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.modal button {
+    width: 48%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #ff4444;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.modal button:hover {
+    background: #cc0000;
+}
+
+/* ResponsywnoÅ›Ä‡ */
+@media (max-width: 400px) {
+    .modal {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .modal button {
+        font-size: 14px;
+    }
+}
+
+.messages {
+  display: flex;
+  flex-direction: column;
+  width: 100%; /* pełna szerokość kontenera */
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 10px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Wiadomość jako flex item */
+.message {
+  max-width: 70%;
+  margin-bottom: 12px;
+  word-wrap: break-word;
+  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Meta info z awatarem i nickiem */
+.message .meta {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.message .meta img {
+  border-radius: 50%;
+  margin-right: 6px;
+  width: 24px;
+  height: 24px;
+}
+
+
+/* Tekst wiadomości */
+.message .text {
+  padding: 8px 12px;
+  border-radius: 18px;
+  line-height: 1.3;
+  display: inline-block;
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+
+/* Wyrównanie do lewej (inne osoby) */
+.message.them {
+  align-self: flex-start;
+}
+
+.message.them .text {
+  background: linear-gradient(135deg, #f0f0f0, #878787);
+  color: #050505;
+  border-top-left-radius: 0;
+}
+
+/* Wyrównanie do prawej (ja) */
+.message.me {
+  align-self: flex-end;
+}
+
+.message.me .text {
+  background: linear-gradient(135deg, #ff5e5e, #bd2020);
+  color: white;
+  border-top-right-radius: 0;
+}
+
+.message.me,
+.message.them {
+  margin: 6px 0;
+}
+
+/* Info pod wiadomością (godzina, status) */
+.message .text .info {
+  font-size: 0.75rem;
+  color: #888;
+  margin-top: 4px;
+  text-align: right;
+}
+
+/* Można zmienić text-align: left; dla .them */
+.message.them .text .info {
+  text-align: left;
+}
+
+/* Animacja wejścia */
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message {
+  animation: fadeSlideIn 0.3s ease both;
+}
+
+.message.them .text {
+  background: linear-gradient(135deg, rgba(240, 240, 240, 0.9), rgba(210, 210, 210, 0.9));
+  color: #050505;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(200, 200, 200, 0.4);
+}
+
+.message.me .text {
+  background: linear-gradient(135deg, rgba(255, 94, 94, 0.95), rgba(204, 0, 0, 0.95));
+  color: white;
+  box-shadow: 0 2px 10px rgba(255, 0, 0, 0.2);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 90, 90, 0.4);
+  position: relative;
+}
+
+.message .text .info {
+  font-size: 0.72rem;
+  margin-top: 6px;
+  opacity: 0.8;
+  text-align: right;
+  font-weight: 500;
+  line-height: 1;
+}
+
+/* Info dla innych użytkowników (ciemnoszare, klasyczne) */
+.message.them .text .info {
+  color: #666;
+  text-align: left;
+}
+
+/* Info dla własnych wiadomości (jasne, półprzezroczyste z cieniem) */
+.message.me .text .info {
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 1px 1px rgba(0,0,0,0.4);
+}
+
+
+.message.me .text .info {
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.4);
+  font-size: 0.72rem;
+  margin-top: 6px;
+  text-align: right;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.status-icon {
+  font-size: 0.75rem;
+  opacity: 0.85;
+  color: #b4ffb4;
+}

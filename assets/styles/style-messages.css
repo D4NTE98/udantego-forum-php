@@ -1,0 +1,145 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1e1e2f;
+    color: #e0e0e0;
+    margin: 0;
+}
+
+.messages-container {
+    display: flex;
+    height: 100vh;
+}
+
+.conversations {
+    width: 25%;
+    background-color: #28293e;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.conversations h3 {
+    margin-bottom: 20px;
+    color: #ff4d4d;
+}
+
+.conversations ul {
+    list-style: none;
+    padding: 0;
+}
+
+.conversations li {
+    margin-bottom: 10px;
+}
+
+.conversations a {
+    text-decoration: none;
+    color: #e0e0e0;
+    display: block;
+    padding: 10px;
+    background-color: #34344a;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.conversations a:hover {
+    background-color: #ff4d4d;
+    color: #fff;
+}
+
+.messages-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.messages-content h3 {
+    color: #ff4d4d;
+    margin-bottom: 20px;
+}
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+.message {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.message.sent {
+    background-color: #76c7c0;
+    color: #1e1e2f;
+    text-align: right;
+}
+
+.message.received {
+    background-color: #34344a;
+}
+
+.send-message-form {
+    display: flex;
+    gap: 10px;
+}
+
+.send-message-form textarea {
+    flex: 1;
+    padding: 10px;
+    background-color: #28293e;
+    border: none;
+    border-radius: 4px;
+    color: #e0e0e0;
+}
+
+.send-message-form button {
+    padding: 10px 20px;
+    background-color: #ff4d4d;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.send-message-form button:hover {
+    background-color: #e04444;
+}
+
+.select-user-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.select-user-form label {
+    font-weight: bold;
+}
+
+.select-user-form select,
+.select-user-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #28293e;
+    color: #e0e0e0;
+}
+
+.select-user-form button {
+    padding: 10px;
+    background-color: #ff4d4d;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.select-user-form button:hover {
+    background-color: #e04444;
+}

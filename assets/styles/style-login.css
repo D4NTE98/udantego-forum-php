@@ -1,0 +1,357 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #121212; 
+    color: #f0f0f0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #0f0f0f, #0f0f0f);
+    color: #f0f0f0;
+    background: url('https://udantego.pl/assets/img/panel.png');
+    background-image: url('https://udantego.pl/assets/img/panel.png');
+    background-size: cover; 
+    background-position: center;
+}
+
+.login-container {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.error-message {
+    color: #e74c3c;
+    margin-bottom: 15px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    width: 100%; /* Zapewnia pełną szerokość */
+}
+
+input {
+    width: 100%; /* Pola tekstowe na pełną szerokość */
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #2c2c2c;
+    color: #f0f0f0;
+    outline: none;
+    transition: background 0.3s ease;
+    box-sizing: border-box; /* Zapobiega przekraczaniu kontenera */
+}
+
+input:focus {
+    background: #3c3c3c;
+}
+
+.login-button {
+    width: 100%; /* Przycisk również na pełną szerokość */
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #e74c3c;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.login-button:hover {
+    background: #c0392b;
+}
+
+.register-link {
+    display: block;
+    margin-top: 5px;
+    color: #e74c3c;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.register-link:hover {
+    color: #c0392b;
+}
+
+
+.back-link {
+    display: block;
+    margin-top: 5px;
+    color: #949494;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: #707070;
+}
+
+.recovery-link {
+    display: block;
+    margin-top: 10px;
+    color: #e74c3c;
+    transition: color 0.3s ease;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+.recovery-link:hover {
+    color: #c0392b;
+}
+
+/* nowe */
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #1a1a1a, #2e2e2e, #1a1a1a);
+    color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #0f0f0f, #0f0f0f);
+    color: #f0f0f0;
+    background: url('https://udantego.pl/assets/img/panel.png');
+    background-image: url('https://udantego.pl/assets/img/panel.png');
+    background-size: cover; 
+    background-position: center;
+}
+
+/* Kontener ogólny dla dwóch kart */
+.container-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+/* Karty */
+.card {
+    background: radial-gradient(circle at top left, #1f1f1f, #121212);
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
+    flex: 1 1 400px; /* lub możesz dać: width: 45%; */
+    max-width: 460px;
+    min-width: 300px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+h1, h2 {
+    color: #e74c3c;
+    margin-bottom: 20px;
+    font-size: 24px;
+    text-align: center;
+}
+
+.error-message {
+    color: #e74c3c;
+    margin-bottom: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #2c2c2c;
+    color: #f0f0f0;
+    outline: none;
+    transition: background 0.3s ease;
+}
+
+.input-group input:focus {
+    background: #3c3c3c;
+}
+
+.login-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #e74c3c;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-weight: bold;
+}
+
+.login-button:hover {
+    background: #c0392b;
+}
+
+.register-link, .back-link {
+    display: block;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 14px;
+    text-align: center;
+}
+
+.register-link {
+    color: #e74c3c;
+}
+
+.register-link:hover {
+    color: #c0392b;
+}
+
+.back-link {
+    color: #888;
+}
+
+.back-link:hover {
+    color: #aaa;
+}
+
+/* Regulamin – przewijany box */
+.terms-box {
+    max-height: 380px;
+    overflow-y: auto;
+    padding-right: 10px;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+/* Paski przewijania dla ciemnego motywu */
+.terms-box::-webkit-scrollbar {
+    width: 8px;
+}
+
+.terms-box::-webkit-scrollbar-thumb {
+    background-color: #555;
+    border-radius: 4px;
+}
+
+.terms-box::-webkit-scrollbar-track {
+    background: #222;
+}
+
+/* Responsywność */
+@media (max-width: 900px) {
+    .container-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        max-width: 90%;
+    }
+}
+
+
+.input-group label {
+    color: #ccc;
+    margin-bottom: 5px;
+    display: block;
+    font-size: 14px;
+}
+
+.input-group select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background-color: #2a2a2a;
+    color: #fff;
+    font-size: 14px;
+    appearance: none;
+    outline: none;
+}
+
+.input-group select:focus {
+    border-color: var(--accent);
+    background-color: #1e1e1e;
+}
+
+.input-group label {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.input-group label a {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+.input-group input[type="checkbox"] {
+    transform: scale(1.2);
+    margin-right: 8px;
+    accent-color: var(--accent);
+}
+
+.input-group .checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ccc;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.recovery-link {
+    display: inline-block;
+    margin: 10px auto 5px;
+    padding: 8px 14px;
+    font-size: 14px;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 4px rgba(231, 76, 60, 0.2);
+}
+
+.recovery-link i {
+    margin-right: 6px;
+}
+
+.recovery-link:hover {
+    background-color: #e74c3c;
+    color: #fff;
+    box-shadow: 0 0 10px rgba(231, 76, 60, 0.4);
+}
+
+.honeytrap {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
+}

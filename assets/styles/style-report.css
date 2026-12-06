@@ -1,0 +1,61 @@
+/* Kontener formularza zgłoszenia - zgodny z forum */
+.report-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #1f1f1f;
+    border: 1px solid #444;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.report-box h2 {
+    color: #e74c3c;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.report-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.report-box label {
+    font-weight: bold;
+    color: #f0f0f0;
+    text-align: left;
+    display: block;
+}
+
+.report-box textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background: #2c2c2c;
+    color: #fff;
+    font-size: 16px;
+    resize: vertical;
+    min-height: 150px;
+}
+
+.report-box button {
+    background: #e74c3c;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.report-box button:hover {
+    background: #c0392b;
+}

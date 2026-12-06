@@ -1,0 +1,736 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #1a1a1a, #121212);
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.post-container {
+    display: flex;
+    flex-direction: row;
+    margin: 30px auto;
+    max-width: 1400px;
+    padding: 20px;
+    gap: 30px;
+}
+
+/* Lewy panel - informacje o uÅ¼ytkowniku */
+.post-sidebar {
+    width: 320px;
+    background: linear-gradient(to bottom, #2b2b2b, #222);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    position: sticky;
+    top: 20px;
+    height: fit-content;
+}
+
+.user-info {
+    text-align: center;
+    padding: 15px;
+}
+
+.avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    border: 3px solid #ff6666;
+    box-shadow: 0 4px 10px rgba(255, 102, 102, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.avatar:hover {
+    transform: scale(1.05);
+}
+
+.username {
+    font-size: 22px;
+    font-weight: bold;
+    background: linear-gradient(to right, #ff6666, #e04e4e);
+    margin: 10px 0;
+}
+
+.reputation {
+    font-size: 16px;
+    color: #ccc;
+    margin: 15px 0;
+}
+
+.reputation-button {
+    background: linear-gradient(to right, #ff6666, #e04e4e);
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.reputation-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 102, 102, 0.4);
+}
+
+/* GÅ‚Ã³wna treÅ›Ä‡ posta */
+.post-content {
+    flex: 1;
+    background: linear-gradient(to bottom, #2b2b2b, #222);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.post-title {
+    font-size: 28px;
+    background: linear-gradient(to right, #ff6666, #e04e4e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #444;
+}
+
+.post-body {
+    line-height: 1.8;
+    font-size: 16px;
+    color: #e0e0e0;
+    padding: 15px 0;
+}
+
+.edit-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: linear-gradient(to right, #ff6666, #e04e4e);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.edit-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 102, 102, 0.4);
+}
+
+h3 {
+    font-size: 16px;
+    border-bottom: 1px solid #444;
+}
+
+.subposts-container {
+    margin-left: 335px;
+    margin-right: 335px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.subpost {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #444;
+}
+
+.subpost-avatar {
+    margin-right: 15px;
+}
+
+.subpost-avatar img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.subpost-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.subpost-username {
+    font-weight: bold;
+    color: #ff6666;
+    margin-left: -5;
+}
+
+.subpost-timestamp {
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 5px;
+    text-align: right;
+}
+
+.subpost-replies {
+    margin-top: 15px;
+    padding-left: 30px;
+}
+
+.subpost-reply {
+    margin-top: 10px;
+    background-color: #4a4a4a;
+    border-radius: 5px;
+    padding: 10px;
+    color: white;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.reply-avatar img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.reply-content {
+    display: flex;
+    align-items: center;
+}
+
+.reply-text {
+    margin-left: 10px;
+    flex-grow: 1;
+    color: white;
+}
+
+.reply-timestamp {
+    font-size: 10px;
+    color: #ccc;
+    text-align: right;
+    margin-top: 5px;
+}
+
+.add-subpost-reply {
+    margin-left: 335px;
+    margin-right: 335px;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #2b2b2b;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.add-subpost-reply textarea {
+    width: 98%;
+    min-height: 60px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    resize: none;
+    margin-bottom: 10px;
+}
+
+.add-subpost-reply button {
+    background-color: #ff6666;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-subpost-reply button:hover {
+    background-color: #e04e4e;
+}
+
+/* Wyrównanie .post-container i .post-sidebar do szerokości subposts-container */
+.post-container {
+    display: flex;
+    flex-direction: row;
+    margin-left: 335px;
+    margin-right: 335px;
+    padding: 20px 0;
+    gap: 30px;
+    /* max-width usunięte, bo margin boczny daje szerokość */
+}
+
+/* Sidebar o stałej szerokości */
+.post-sidebar {
+    width: 320px;
+    background: linear-gradient(to bottom, #2b2b2b, #222);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    position: sticky;
+    top: 20px;
+    height: fit-content;
+    
+}
+
+/* Subposts-container już masz dobrze */
+
+@media (max-width: 1400px) {
+    /* Przy szerokości poniżej 1400px zmniejszamy marginesy */
+    .post-container,
+    .subposts-container,
+    .add-subpost-reply {
+        margin-left: 50px;
+        margin-right: 50px;
+    }
+}
+
+@media (max-width: 1024px) {
+    /* Przy mniejszych ekranach ustawiamy kolumnowy układ i usuwamy marginesy */
+    .post-container {
+        flex-direction: column;
+        margin-left: 20px;
+        margin-right: 20px;
+        padding: 10px 0;
+    }
+
+    .post-sidebar {
+        width: 100%;
+        position: relative;
+        top: auto;
+        margin-bottom: 20px;
+    }
+
+    .post-content {
+        width: 100%;
+    }
+
+    .subposts-container,
+    .add-subpost-reply {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Na bardzo małych ekranach zmniejszamy paddingi i fonty dla wygody */
+    body {
+        font-size: 14px;
+    }
+
+    .post-container,
+    .subposts-container,
+    .add-subpost-reply {
+        margin-left: 10px;
+        margin-right: 10px;
+        padding: 10px;
+    }
+
+    .post-sidebar,
+    .post-content {
+        padding: 15px;
+    }
+}
+
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #333;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    opacity: 0.95;
+    z-index: 9999;
+    box-shadow: 0 0 10px #000;
+    font-family: sans-serif;
+    animation: fadein 0.3s ease;
+}
+.toast-success {
+    background: #28a745;
+}
+.toast-error {
+    background: #dc3545;
+}
+@keyframes fadein {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 0.95; transform: translateY(0); }
+}
+
+.editor {
+    width: 100%;
+    min-height: 200px;
+    background: #1e1e1e;
+    color: #fff;
+    padding: 15px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    font-family: monospace;
+}
+
+.attachment-img {
+    max-width: 300px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid #444;
+}
+
+.post-attachments {
+    margin-top: 20px;
+    border-top: 1px solid #333;
+    padding-top: 10px;
+}
+.post-attachments img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+.post-attachments a {
+    color: #ff4c4c;
+    text-decoration: underline;
+}
+
+.bbcode-code {
+    background: #1e1e1e;
+    color: #e0e0e0;
+    padding: 15px;
+    border-radius: 6px;
+    font-family: 'Courier New', monospace;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    margin: 15px 0;
+}
+
+.post-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 40px auto;
+  padding: 20px;
+  max-width: 1200px;
+  background: #1a1a1a;
+  border-radius: 10px;
+}
+
+.post-sidebar {
+  width: 250px;
+  background: #2b2b2b;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+}
+
+.post-content {
+  flex: 1;
+  background: #222;
+  border-radius: 10px;
+  padding: 20px;
+  overflow-wrap: break-word;
+}
+
+.subpost {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    background: #1e1e1e;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+.subpost-sidebar {
+    width: 220px;
+    background: #2b2b2b;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.subpost-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid #e63946;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+.subpost-username {
+    font-weight: bold;
+    color: #fff;
+    margin: 5px 0;
+    font-size: 1.1rem;
+}
+
+.subpost-group {
+    font-size: 0.95rem;
+    font-style: italic;
+    color: #aaa;
+}
+
+.subpost-content {
+    flex: 1;
+    background: #292929;
+    padding: 15px;
+    border-radius: 8px;
+    color: #f0f0f0;
+    word-wrap: break-word;
+    overflow-x: auto;
+}
+
+.subpost-body {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.subpost-timestamp {
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .subpost {
+        flex-direction: column;
+    }
+
+    .subpost-sidebar, .subpost-content {
+        width: 100%;
+    }
+
+    .subpost-sidebar {
+        text-align: left;
+    }
+}
+
+.subposts-container {
+    margin-left: 339px;
+    margin-right: 339px;
+    margin-top: 40px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+.subpost-sidebar {
+    width: 220px;
+    background: #2b2b2b;
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.subpost-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid #e63946;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.subpost-username {
+    font-weight: bold;
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.subpost-group {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #aaa;
+}
+
+.subpost-content {
+    flex: 1;
+    background: #292929;
+    border-radius: 10px;
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #f0f0f0;
+}
+
+.subpost-rep-btn {
+    background: none;
+    border: 1px solid #555;
+    padding: 4px 10px;
+    border-radius: 6px;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.subpost-rep-btn:hover {
+    background-color: #e63946;
+    border-color: #e63946;
+}
+
+.subpost-wrapper {
+    display: flex;
+    background: #1e1e1e;
+    border-radius: 12px;
+    padding: 1px;
+    margin-bottom: 25px;
+    gap: 20px;
+    align-items: stretch; /* ← DOPASOWUJE sidebar i content do tej samej wysokości */
+}
+
+.subpost-sidebar {
+    width: 220px;
+    background: #2b2b2b;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* wyśrodkowanie pionowe */
+
+    width: 250px;
+    background: #2b2b2b;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+}
+
+.subpost-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid #e63946;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.subpost-content {
+    flex: 1;
+    background: #292929;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #f0f0f0;
+    overflow-wrap: break-word;
+}
+
+.subpost-body {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+.subpost-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #bbb;
+}
+
+.post-header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px auto 0;
+    padding: 15px 30px;
+    background: #1e1e1e;
+    border-bottom: 2px solid #333;
+    border-radius: 8px 8px 0 0;
+    max-width: 1100px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.post-page-title {
+    font-size: 24px;
+    color: #ff4c4c;
+    margin: 0;
+}
+
+.viewers-btn {
+    background: #444;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.viewers-btn:hover {
+    background: #c43030;
+}
+
+/* Modal style */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #222;
+    padding: 25px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    color: #fff;
+    box-shadow: 0 0 10px #000;
+}
+
+.modal-content h3 {
+    margin-top: 0;
+    color: #ff4c4c;
+    font-size: 20px;
+}
+
+.viewers-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.viewers-list li {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+}
+
+.close {
+    float: right;
+    font-size: 22px;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.mention {
+    color: #ff4c4c;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: rgba(255, 76, 76, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: background 0.2s ease;
+}
+
+.mention:hover {
+    background-color: rgba(255, 76, 76, 0.25);
+    text-decoration: underline;
+}

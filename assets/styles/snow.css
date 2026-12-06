@@ -1,0 +1,103 @@
+/* święta */
+.snowflake {
+    position: fixed;
+    top: -10px;
+    z-index: 9999;
+    color: #fff;
+    font-size: 1em;
+    user-select: none;
+    pointer-events: none;
+    animation: fall linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
+
+.christmas-lights-container {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    overflow: visible;
+    z-index: 10;
+    background: transparent;
+    pointer-events: none;
+    border-top: 1px solid rgba(255, 255, 255 0.45);
+}
+
+.light-bulb {
+    position: absolute;
+    top: 5px;
+    width: 12px;
+    height: 18px;
+    border-radius: 50% 50% 45% 45%;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+    transform: rotate(15deg);
+    animation: blink 2s infinite, sway 3s ease-in-out infinite;
+    transform-origin: top center;
+}
+
+.light-bulb:nth-child(4n+1) { background-color: #ff4c4c; }
+.light-bulb:nth-child(4n+2) { background-color: #4cff4c; }
+.light-bulb:nth-child(4n+3) { background-color: #4c4cff; }
+.light-bulb:nth-child(4n+4) { background-color: #ffff4c; }
+
+@keyframes blink {
+    0%, 100%   { opacity: 1; filter: brightness(1.2); }
+    50%        { opacity: 0.4; filter: brightness(0.7); }
+}
+
+@keyframes sway {
+    0%   { transform: rotate(10deg); }
+    50%  { transform: rotate(-10deg); }
+    100% { transform: rotate(10deg); }
+}
+
+/* halloween */
+.halloween-decorations {
+        position: relative;
+        width: 100%;
+        height: 100px;
+        margin-top: -10px;
+        z-index: 20;
+        overflow: visible;
+    }
+
+    .halloween {
+        position: absolute;
+        top: 0;
+        animation: float 4s ease-in-out infinite;
+        max-height: 80px;
+    }
+
+    .pumpkin {
+        left: 10%;
+        animation-delay: 0s;
+    }
+
+    .ghost {
+        left: 45%;
+        animation-delay: 1s;
+    }
+
+    .spider {
+        left: 80%;
+        animation: swing 2s infinite alternate;
+        transform-origin: top center;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    @keyframes swing {
+        0% { transform: rotate(-10deg); }
+        100% { transform: rotate(10deg); }
+    }

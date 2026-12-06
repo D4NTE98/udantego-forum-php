@@ -1,0 +1,129 @@
+/* Kontener formularza */
+.content-create {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Wyśrodkowanie wszystkich elementów */
+    max-width: 1200px; /* Ograniczona szerokość */
+    margin: 50px auto; /* Wyśrodkowanie */
+    padding: 20px;
+    background: #1f1f1f;
+    border: 1px solid #444;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Nagłówek */
+.content-create h2 {
+    color: #e74c3c;
+    margin-bottom: 20px;
+}
+
+/* Komunikat błędu */
+.error {
+    color: #e74c3c;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Formularz */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Odstęp między polami */
+    width: 900px;
+}
+
+/* Etykiety */
+label {
+    font-weight: bold;
+    color: #f0f0f0;
+    text-align: left;
+}
+
+/* Pola input */
+input[type="text"], textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background: #2c2c2c;
+    color: #fff;
+    font-size: 16px;
+}
+
+/* Przycisk */
+button {
+    background: #e74c3c;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #c0392b;
+}
+
+.tags-selection {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.tag-option {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.tag-option:hover {
+    transform: scale(1.05);
+}
+
+.tag-option input[type="checkbox"] {
+    transform: scale(1.2);
+}
+
+.tag-checkboxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 10px 0 20px;
+}
+
+.tag-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.tag-label:hover {
+    transform: scale(1.05);
+}
+
+.tag-label input[type="checkbox"] {
+    transform: scale(1.2);
+}
+
+.tag-label input[type="checkbox"]:disabled + span {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

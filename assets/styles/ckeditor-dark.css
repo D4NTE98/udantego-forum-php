@@ -1,0 +1,11 @@
+body.dark-editor {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+    font-family: 'Poppins', sans-serif;
+}
+p, h1, h2, h3, li {
+    color: #f0f0f0;
+}
+a {
+    color: #e74c3c;
+}

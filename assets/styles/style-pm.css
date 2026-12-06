@@ -1,0 +1,552 @@
+/*
+    @project: d4tech-forum
+    @author: Maciej "D4NTE" W.
+    @perms: Nie zezwalam na wykorzystywanie mojego kodu bez mojej zgody.
+    @file: style-pm.css
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Ogólne */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #121212;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Kontener główny */
+.pm-container {
+    display: flex;
+    height: 85vh;
+    max-width: 1400px;
+    margin: 30px auto;
+    background: #1e1e1e;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Sidebar (lewa część) */
+.pm-sidebar {
+    width: 30%;
+    background: #252525;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pm-sidebar h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    text-align: center;
+    color: #e74c3c;
+}
+
+.pm-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.pm-sidebar li {
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    transition: background 0.3s;
+}
+
+.pm-sidebar li.active,
+.pm-sidebar li:hover {
+    background: #333;
+}
+
+.pm-sidebar a {
+    text-decoration: none;
+    color: #fff;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
+}
+
+.pm-sidebar .avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid #e74c3c;
+}
+
+/* Nowa wiadomość */
+.new-message-box {
+    margin-top: 20px;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.new-message-box h4 {
+    text-align: center;
+    color: #e74c3c;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.new-message-box form,
+.new-message-box select,
+.new-message-box input,
+.new-message-box textarea,
+.new-message-box button {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.new-message-box select,
+.new-message-box input,
+.new-message-box textarea {
+    background: #222;
+    border: 1px solid #444;
+    color: #fff;
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.new-message-box textarea {
+    resize: vertical;
+    min-height: 100px;
+    line-height: 1.5;
+}
+
+.new-message-box button {
+    background: #e74c3c;
+    border: none;
+    padding: 14px;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-weight: bold;
+    font-size: 1rem;
+    height: 52px;
+}
+
+.new-message-box button:hover {
+    background: #c0392b;
+}
+
+
+/* Okno rozmowy */
+.pm-chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: #181818;
+    padding: 20px;
+    overflow: hidden; 
+    min-height: 0; 
+}
+
+
+/* Lista wiadomości */
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+    margin-bottom: 10px;
+}
+
+/* Wiadomość */
+.message {
+    max-width: 100%;
+    margin-bottom: 12px;
+    word-wrap: break-word;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    animation: fadeSlideIn 0.3s ease both;
+}
+
+/* Nadawca i avatar */
+.message .meta {
+    display: flex;
+    align-items: center;
+    margin-bottom: 4px;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.message .meta img {
+    border-radius: 50%;
+    margin-right: 6px;
+    width: 24px;
+    height: 24px;
+}
+
+/* Tekst wiadomości */
+.message .text {
+    padding: 8px 12px;
+    border-radius: 18px;
+    line-height: 1.4;
+    display: inline-block;
+    max-width: 100%;
+    word-wrap: break-word;
+}
+
+/* Wiadomości innych */
+.message.them {
+    align-self: flex-start;
+}
+
+.message.them .text {
+    background: linear-gradient(135deg, rgba(240, 240, 240, 0.9), rgba(210, 210, 210, 0.9));
+    color: #050505;
+    border-top-left-radius: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(200, 200, 200, 0.4);
+    backdrop-filter: blur(4px);
+}
+
+.message.them .text .info {
+    color: #666;
+    text-align: left;
+}
+
+/* Moje wiadomości */
+.message.me {
+    align-self: flex-end;
+}
+
+.message.me .text {
+    background: linear-gradient(135deg, rgba(255, 94, 94, 0.95), rgba(204, 0, 0, 0.95));
+    color: white;
+    border-top-right-radius: 0;
+    box-shadow: 0 2px 10px rgba(255, 0, 0, 0.2);
+    border: 1px solid rgba(255, 90, 90, 0.4);
+    backdrop-filter: blur(6px);
+    position: relative;
+}
+
+.message.me .text .info {
+    color: rgba(255, 255, 255, 0.85);
+    text-shadow: 0 1px 1px rgba(0,0,0,0.4);
+    font-size: 0.72rem;
+    text-align: right;
+    display: flex;
+    justify-content: flex-end;
+    gap: 4px;
+    margin-top: 6px;
+}
+
+.status-icon {
+    font-size: 0.75rem;
+    opacity: 0.85;
+    color: #b4ffb4;
+}
+
+/* Animacja wejścia */
+@keyframes fadeSlideIn {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Formularz wiadomości (jeśli dodasz) */
+#message-form {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #333;
+    margin-top: auto;
+    box-sizing: border-box;
+}
+
+#message-form input[type="text"],
+#message-form button {
+    height: 52px;
+    font-size: 1rem;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+#message-form input[type="text"] {
+    flex-grow: 1;
+    padding: 0 16px;
+    border: 1px solid #444;
+    background-color: #252525;
+    color: #fff;
+    min-width: 0;
+}
+
+#message-form button {
+    padding: 0 24px;
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+    white-space: nowrap;
+}
+
+#message-form button:hover {
+    background-color: #c0392b;
+}
+
+
+
+/* Responsywność */
+@media (max-width: 768px) {
+    .pm-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .pm-sidebar {
+        width: 100%;
+        height: auto;
+        overflow-x: auto;
+        flex-direction: column;
+    }
+
+    .pm-chat {
+        padding: 10px;
+    }
+
+    .message {
+        max-width: 90%;
+    }
+
+    .new-message-box {
+        margin-top: 10px;
+    }
+}
+
+.emoji-picker {
+    margin-top: 10px;
+    position: relative;
+    display: inline-block;
+}
+
+.emoji-picker button {
+    background: #2d2d2d;
+    border: 1px solid #444;
+    color: white;
+    padding: 6px 10px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.emoji-picker button:hover {
+    background: #444;
+}
+
+
+#emoji-container span {
+  cursor: pointer;
+  font-size: 22px;
+  margin: 5px;
+  display: inline-block;
+  transition: transform 0.1s ease;
+}
+
+#emoji-container span:hover {
+  transform: scale(1.3);
+}
+
+.unread-badge {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    background-color: #e74c3c;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== MOTYW 1 – Czerwony ciemny ===== */
+.chat-theme-1 {
+    background: linear-gradient(135deg, #dd4b4b, #311111, #4b1515);
+    background-size: 300% 300%;
+    animation: bgMove 15s ease infinite;
+}
+.chat-theme-1 .message.them .text {
+    background: rgba(255, 245, 245, 0.85);
+    color: #2b0000;
+    border: 1px solid rgba(255, 200, 200, 0.3);
+}
+.chat-theme-1 .message.me .text {
+    background: rgba(204, 0, 0, 0.8);
+    color: white;
+    border: 1px solid rgba(255, 100, 100, 0.4);
+}
+
+/* ===== MOTYW 2 – Niebieski ocean ===== */
+.chat-theme-2 {
+    background: linear-gradient(135deg, #1a2a6c, #1e3c72, #2a5298);
+    background-size: 300% 300%;
+    animation: bgMove 15s ease infinite;
+}
+.chat-theme-2 .message.them .text {
+    background: rgba(240, 248, 255, 0.85);
+    color: #0a1a3a;
+    border: 1px solid rgba(200, 220, 255, 0.3);
+}
+.chat-theme-2 .message.me .text {
+    background: rgba(30, 60, 150, 0.85);
+    color: white;
+    border: 1px solid rgba(100, 140, 255, 0.4);
+}
+
+/* ===== MOTYW 3 – Fioletowo-różowy neon ===== */
+.chat-theme-3 .message.them .text {
+    background: rgba(255, 240, 255, 0.85);
+    color: #330044;
+    border: 1px solid rgba(255, 200, 255, 0.3);
+}
+.chat-theme-3 .message.me .text {
+    background: rgba(160, 0, 150, 0.8);
+    color: white;
+    border: 1px solid rgba(255, 140, 255, 0.4);
+}
+
+/* Motyw Kosmos */
+.chat-theme-3 {
+    background: radial-gradient(ellipse at bottom, #0d1b2a 0%, #000000 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.chat-theme-3::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 200%; height: 200%;
+    background: transparent url('https://udantego.pl/assets/img/kosmos.png') repeat;
+    background-size: 3px 3px;
+    animation: starsMove 60s linear infinite;
+    opacity: 0.5;
+}
+
+/*
+.chat-theme-3::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 200%; height: 200%;
+    background: transparent url('https://udantego.pl/assets/img/kosmos.png') repeat;
+    background-size: 2px 2px;
+    animation: starsMove 120s linear infinite;
+    opacity: 0.3;
+}
+*/
+
+@keyframes starsMove {
+    from { transform: translateY(0); }
+    to { transform: translateY(-50%); }
+}
+
+.chat-theme-3 .message.me .text {
+    background-color: rgba(30, 30, 60, 0.8);
+    color: #fff;
+    border: 1px solid #3a3a6a;
+}
+
+.chat-theme-3 .message.them .text {
+    background-color: rgba(60, 30, 30, 0.8);
+    color: #fff;
+    border: 1px solid #6a3a3a;
+}
+
+/* ===== MOTYW 4 – Zielony neon ===== */
+.chat-theme-4 {
+    background: linear-gradient(135deg, #00ff87, #00996c, #0f2027);
+    background-size: 300% 300%;
+    animation: bgMove 15s ease infinite;
+}
+.chat-theme-4 .message.them .text {
+    background: rgba(240, 255, 245, 0.85);
+    color: #00331a;
+    border: 1px solid rgba(200, 255, 220, 0.3);
+}
+.chat-theme-4 .message.me .text {
+    background: rgba(0, 150, 100, 0.85);
+    color: white;
+    border: 1px solid rgba(100, 255, 200, 0.4);
+}
+
+/* ===== MOTYW 5 – Pastelowe niebo ===== */
+.chat-theme-5 {
+    background: linear-gradient(135deg, #89f7fe, #66a6ff, #a1c4fd);
+    background-size: 300% 300%;
+    animation: bgMove 15s ease infinite;
+}
+.chat-theme-5 .message.them .text {
+    background: rgba(255, 255, 255, 0.85);
+    color: #002040;
+    border: 1px solid rgba(200, 220, 255, 0.3);
+}
+.chat-theme-5 .message.me .text {
+    background: rgba(70, 130, 200, 0.85);
+    color: white;
+    border: 1px solid rgba(150, 200, 255, 0.4);
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.message.them .text,
+.message.me .text {
+    border-radius: 18px;
+    padding: 8px 12px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.theme-selector {
+    background: #1e1e1e;
+    color: #fff;
+    border: 2px solid #444;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.theme-selector:hover {
+    border-color: #888;
+    background: #2a2a2a;
+}
+
+.theme-selector:focus {
+    border-color: #00b4ff;
+    box-shadow: 0 0 8px #00b4ff77;
+}
+
+.theme-label {
+    color: #ccc;
+    font-weight: bold;
+    margin-right: 8px;
+    font-size: 14px;
+}
